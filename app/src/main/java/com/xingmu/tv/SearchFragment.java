@@ -98,7 +98,7 @@ public class SearchFragment extends BaseFragment implements View.OnClickListener
         searchButton.setOnClickListener(this);
         keyboardToggle.setOnClickListener(this);
 
-        GridLayoutManager glm = new GridLayoutManager(requireContext(), getResources().getInteger(R.integer.grid_columns));
+        GridLayoutManager glm = new GridLayoutManager(requireContext(), getResources().getInteger(R.integer.search_columns));
         results.setLayoutManager(glm);
         int halfGap = getResources().getDimensionPixelSize(R.dimen.card_gap) / 2;
         results.setPadding(halfGap, 0, halfGap, 0);

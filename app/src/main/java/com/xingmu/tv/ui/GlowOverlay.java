@@ -76,6 +76,8 @@ public class GlowOverlay extends View implements ViewTreeObserver.OnGlobalFocusC
 
     public void setTarget(View view) {
         if (view == this) view = null;
+        // Text inputs draw their own focus state; a halo ring around them reads as a misaligned frame.
+        if (view instanceof android.widget.EditText) view = null;
         if (view != null && (!view.isShown() || view.getWidth() <= 0 || view.getHeight() <= 0)) {
             view = null;
         }
