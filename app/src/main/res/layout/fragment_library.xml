@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:orientation="vertical"
+    android:paddingLeft="@dimen/content_pad_h"
+    android:paddingTop="@dimen/topbar_space"
+    android:paddingRight="@dimen/content_pad_h">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="bottom"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/Text.PageTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/library_title" />
+
+            <TextView
+                style="@style/Text.PageSubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="@string/library_subtitle" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/library_source"
+            style="@style/Text.Chip"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/chip_height"
+            android:clickable="false"
+            android:focusable="false" />
+    </LinearLayout>
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/section_gap"
+        android:focusable="false"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/library_chips"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" />
+    </HorizontalScrollView>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipChildren="false"
+        android:layout_marginTop="@dimen/row_header_gap">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/library_grid"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:paddingBottom="@dimen/section_gap"
+            android:scrollbars="none" />
+
+        <LinearLayout
+            android:id="@+id/library_state"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="@dimen/section_gap">
+
+            <ProgressBar
+                android:id="@+id/library_progress"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:indeterminateTint="@color/focus" />
+
+            <TextView
+                android:id="@+id/library_state_title"
+                style="@style/Text.EmptyTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:id="@+id/library_state_text"
+                style="@style/Text.EmptyBody"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:maxWidth="420dp" />
+
+            <TextView
+                android:id="@+id/library_retry"
+                style="@style/Button.Primary"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/btn_height"
+                android:layout_marginTop="@dimen/section_gap"
+                android:text="@string/action_retry"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <ProgressBar
+            android:id="@+id/library_more"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginBottom="6dp"
+            android:indeterminateTint="@color/focus"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/library_end_text"
+            style="@style/Text.SectionMeta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginBottom="4dp"
+            android:text="@string/library_end"
+            android:visibility="gone" />
+    </FrameLayout>
+
+</LinearLayout>

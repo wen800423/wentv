@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Deep cinematic dark, warm amber glow, white focus accents -->
+    <color name="bg">#0B0B0E</color>
+    <color name="bg_secondary">#101014</color>
+    <color name="surface">#16161B</color>
+    <color name="surface_high">#1F1F26</color>
+    <color name="surface_focus">#2A2A33</color>
+    <color name="stroke">#32323C</color>
+    <color name="stroke_soft">#23232B</color>
+
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B9B9C4</color>
+    <color name="text_muted">#868694</color>
+
+    <color name="accent">#FF6B2C</color>
+    <color name="accent_pressed">#E65A1E</color>
+    <color name="accent_light">#FFB58C</color>
+    <color name="accent_soft">#33201A</color>
+    <color name="on_accent">#FFFFFF</color>
+
+    <color name="focus">#FFFFFF</color>
+    <color name="focus_pressed">#FFE8DC</color>
+    <color name="focus_dark">#0B0B0E</color>
+    <color name="glow">#FF9A3C</color>
+
+    <color name="success">#3DDC97</color>
+    <color name="danger">#FF6B6B</color>
+    <color name="transparent">#00000000</color>
+    <color name="scrim">#B3000000</color>
+    <color name="overlay_panel">#F2101015</color>
+    <color name="placeholder_start">#24242F</color>
+    <color name="placeholder_end">#17171E</color>
+    <color name="white_10">#1AFFFFFF</color>
+    <color name="white_20">#33FFFFFF</color>
+    <color name="white_60">#99FFFFFF</color>
+    <color name="black_60">#99000000</color>
+</resources>

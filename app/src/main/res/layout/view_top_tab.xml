@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_top_tab"
+    android:clickable="true"
+    android:descendantFocusability="blocksDescendants"
+    android:focusable="true"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingLeft="@dimen/top_tab_pad_h"
+    android:paddingTop="@dimen/top_tab_pad_top"
+    android:paddingRight="@dimen/top_tab_pad_h"
+    android:paddingBottom="@dimen/top_tab_pad_bottom">
+
+    <TextView
+        android:id="@+id/nav_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:duplicateParentState="true"
+        android:fontFamily="sans-serif-medium"
+        android:includeFontPadding="false"
+        android:singleLine="true"
+        android:textColor="@color/top_tab_text"
+        android:textSize="@dimen/nav_text" />
+
+    <View
+        android:id="@+id/nav_underline"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/nav_underline_h"
+        android:layout_marginTop="@dimen/nav_underline_top"
+        android:background="@drawable/top_tab_underline"
+        android:duplicateParentState="true" />
+</LinearLayout>

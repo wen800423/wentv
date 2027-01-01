@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 960 x 540 dp tier (1080p @ 320dpi, the standard Android TV canvas) -->
+    <dimen name="nav_text">17sp</dimen>
+    <dimen name="nav_indicator_w">4dp</dimen>
+    <dimen name="nav_indicator_h">24dp</dimen>
+
+    <dimen name="content_pad_h">28dp</dimen>
+    <dimen name="content_pad_top">22dp</dimen>
+    <dimen name="page_title">30sp</dimen>
+    <dimen name="page_subtitle">14sp</dimen>
+    <dimen name="section_title">21sp</dimen>
+    <dimen name="section_meta">13sp</dimen>
+
+    <dimen name="card_width">150dp</dimen>
+    <dimen name="card_gap">15dp</dimen>
+    <dimen name="card_title">15sp</dimen>
+    <dimen name="card_subtitle">12sp</dimen>
+    <dimen name="card_radius">16dp</dimen>
+    <dimen name="card_pad">6dp</dimen>
+    <dimen name="card_title_gap">7dp</dimen>
+    <dimen name="row_gap">15dp</dimen>
+    <dimen name="row_header_gap">7dp</dimen>
+    <dimen name="hero_poster_w">134dp</dimen>
+    <dimen name="hero_title">44sp</dimen>
+    <dimen name="hero_meta">15sp</dimen>
+    <dimen name="hero_desc">15sp</dimen>
+    <dimen name="hero_badge">12sp</dimen>
+
+    <dimen name="btn_text">15sp</dimen>
+    <dimen name="btn_height">42dp</dimen>
+    <dimen name="btn_pad_h">18dp</dimen>
+    <dimen name="btn_gap">10dp</dimen>
+    <dimen name="chip_height">36dp</dimen>
+    <dimen name="chip_pad_h">14dp</dimen>
+    <dimen name="chip_text">13sp</dimen>
+    <dimen name="chip_gap">9dp</dimen>
+
+    <dimen name="input_height">46dp</dimen>
+    <dimen name="input_text">16sp</dimen>
+    <dimen name="key_height">38dp</dimen>
+    <dimen name="key_text">15sp</dimen>
+    <dimen name="key_gap">4dp</dimen>
+    <dimen name="badge_text">10sp</dimen>
+    <dimen name="badge_pad_h">6dp</dimen>
+
+    <dimen name="detail_poster_w">140dp</dimen>
+    <dimen name="detail_poster_gap">20dp</dimen>
+    <dimen name="detail_title">28sp</dimen>
+    <dimen name="detail_meta">14sp</dimen>
+    <dimen name="detail_summary">14sp</dimen>
+    <dimen name="episode_text">19sp</dimen>
+    <dimen name="episode_height">56dp</dimen>
+    <dimen name="episode_gap">10dp</dimen>
+
+    <dimen name="panel_width">264dp</dimen>
+    <dimen name="player_pad">22dp</dimen>
+    <dimen name="player_title">24sp</dimen>
+    <dimen name="player_meta">14sp</dimen>
+    <dimen name="player_btn_text">16sp</dimen>
+    <dimen name="player_btn_h">42dp</dimen>
+    <dimen name="player_btn_pad_h">13dp</dimen>
+    <dimen name="player_btn_gap">7dp</dimen>
+    <dimen name="player_time">13sp</dimen>
+    <dimen name="player_hud_text">19sp</dimen>
+
+    <dimen name="empty_title">22sp</dimen>
+    <dimen name="empty_text">14sp</dimen>
+    <dimen name="list_panel_gap">16dp</dimen>
+    <dimen name="list_item_pad">12dp</dimen>
+    <dimen name="list_item_gap">8dp</dimen>
+    <dimen name="settings_card_pad">18dp</dimen>
+    <dimen name="settings_card_gap">14dp</dimen>
+    <dimen name="section_gap">18dp</dimen>
+    <dimen name="thumbnail_w">100dp</dimen>
+    <dimen name="hero_full_height">500dp</dimen>
+    <dimen name="hero_content_top">86dp</dimen>
+    <dimen name="topbar_pad_top">12dp</dimen>
+    <dimen name="topbar_pad_bottom">6dp</dimen>
+    <dimen name="topbar_space">86dp</dimen>
+    <dimen name="top_tab_pad_h">13dp</dimen>
+    <dimen name="top_tab_pad_top">7dp</dimen>
+    <dimen name="top_tab_pad_bottom">6dp</dimen>
+    <dimen name="top_tab_gap">2dp</dimen>
+    <dimen name="topbar_logo">32dp</dimen>
+    <dimen name="brand_gap">8dp</dimen>
+    <dimen name="topbar_brand">18sp</dimen>
+    <dimen name="nav_underline_h">3dp</dimen>
+    <dimen name="nav_underline_top">5dp</dimen>
+    <dimen name="glow_halo">10dp</dimen>
+</resources>

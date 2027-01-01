@@ -1,0 +1,3 @@
+-keep class com.xingmu.tv.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**
